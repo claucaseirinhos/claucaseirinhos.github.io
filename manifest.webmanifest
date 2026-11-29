@@ -1,0 +1,20 @@
+{
+  "name": "Cláu Caseirinhos",
+  "short_name": "Cláu",
+  "description": "Controle de produção, pontos de venda e caixa",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FBF5F3",
+  "theme_color": "#4E2A26",
+  "lang": "pt-BR",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ],
+  "shortcuts": [
+    {"name": "Visitar ponto", "url": "./?acao=visita", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]},
+    {"name": "Venda direta", "url": "./?acao=venda", "icons": [{"src": "icon-192.png", "sizes": "192x192"}]}
+  ]
+}
